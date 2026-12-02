@@ -107,3 +107,8 @@ band camp, cancelled, wedding or private. Add `#private` to any event's descript
 Cloudflare dashboard → **Workers & Pages → Create → Pages → Connect to Git** → pick this repository.
 Framework preset: **None**. Build command: *(leave empty)*. Build output directory: `/`.
 After that, every commit to `main` publishes automatically.
+
+## License
+
+The website code (HTML, CSS and JavaScript) is MIT licensed. See [LICENSE](LICENSE).
+The band name, logo, photos, videos and written content belong to the band and are not covered by that license.
