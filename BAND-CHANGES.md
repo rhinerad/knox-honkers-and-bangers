@@ -1,5 +1,13 @@
 # Band Changes Log — a running, newest-first record of what bandmates change or ask to change on the website.
 
+## Thu Dec 3, 2026
+
+**Waiting on you:**
+- [Pull request #1 "Add a license"](https://github.com/rhinerad/knox-honkers-and-bangers/pull/1) is open and ready to merge (no conflicts) — needs your review/merge. Its note asks you to check that the band is OK with the website code being open source before merging.
+
+- **rhinerad** created a new branch, **portfolio/license**, and added a license on it (Wed Dec 2, 3:48 PM): a new LICENSE file making the website's code open source under the MIT license, plus a note in the README saying the band's name, logo, photos, videos and written content still belong to the band and are not covered. No pages of the site change. Not on the live site until the pull request is merged. [Commit 064d85f](https://github.com/rhinerad/knox-honkers-and-bangers/commit/064d85f4d27b7c4e86c2dab3c0eb7ecf41269815)
+- **rhinerad** opened pull request #1, "Add a license", asking to bring that change into the main site (Wed Dec 2, 3:49 PM). No reviews or comments yet. [PR #1](https://github.com/rhinerad/knox-honkers-and-bangers/pull/1)
+
 ## Wed Oct 21, 2026
 
 **Waiting on you:** nothing — no open pull requests.
